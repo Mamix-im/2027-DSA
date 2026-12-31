@@ -8,5 +8,7 @@ public class variables {
         String x = "piter";
         System.out.println(x);
         System.out.println(c);
+         a = b;  //  first problme int a = b X   right a = b;
+        System.out.println(a);
     }
 }
